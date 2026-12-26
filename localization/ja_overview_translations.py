@@ -460,7 +460,8 @@ JA_OVERVIEW: dict[str, str] = {
     "",
     # CBN / カンナビノール（nervewing）
     "Ranked #23 (no standalone report); straightforward sleep aid.":
-    "",
+    # CBN for Jamie Corroon (2021). Cannabinol and Sleep: Separating Fact from Fiction. Cannabis and Cannabinoid Research, 6(5), 366–371.
+    "CBN（カンナビノール）は、大麻草に含まれるカンナビノイドの一種で、主にTHC（テトラヒドロカンナビノール）が酸化・分解する過程で生成されます。CB1・CB2受容体との相互作用が確認されており、鎮静作用や睡眠への影響が研究されています。睡眠補助を目的とした製品にも使用されていますが、ヒトを対象とした臨床研究は限られており、CBN単体による睡眠促進効果は科学的に十分立証されていません。",
     # Trihexyphenidyl / トリヘキシフェニジル（psychonautwiki）
     "Trihexyphenidyl (THP, Pacitane, Benzhexol, Trihex, Artane, and others) is an anticholinergic substance of the antimuscarinic class used to treat stiffness, tremors, spasms, and poor muscle control. In high doses, it has been reported to act as a psychedelic and deliriant. \nTrihexyphenidyl has been used for the symptomatic treatment of Parkinson's disease as approved by the FDA in the United States since 2003. It is also used for the treatment of drug-induced movement disorders such as essential tremors and akathisia, commonly caused by antipsychotics.":
     "",
