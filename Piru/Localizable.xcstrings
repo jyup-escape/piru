@@ -1484,7 +1484,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "「マザーシップ墜落」"
+            "value" : "「母艦墜落」"
           }
         },
         "ko" : {
@@ -3209,7 +3209,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ · 谷値からピークまで"
+            "value" : "%@ · 最低値〜ピーク値"
           }
         },
         "ko" : {
@@ -10201,7 +10201,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@が抑制"
+            "value" : "%@が弱める経路"
           }
         },
         "ko" : {
@@ -10330,7 +10330,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@が誘導"
+            "value" : "%@が強める経路"
           }
         },
         "ko" : {

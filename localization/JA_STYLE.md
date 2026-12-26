@@ -4,6 +4,12 @@
 context. Use short labels for tabs and buttons, and 丁寧体 (です・ます) for
 instructions, explanations, and warnings.
 
+Database text has its own tables, keyed by the complete English text:
+`ja_overview_translations.py` (substance overviews) and `ja_moa_translations.py`
+(mechanisms of action). An empty string is awaiting its translation and shows in English.
+`ja_fill.py` adds the texts the database gained; `translate_catalog.py` writes the
+finished ones to the app's catalogs.
+
 ## Register
 
 Neutral, the way Apple's own Japanese Health app and the くすりのしおり patient leaflets

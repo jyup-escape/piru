@@ -516,7 +516,7 @@ struct SubstanceShareCard: View {
     /// sentence of the (locale-resolved) substance overview, with parenthetical
     /// alias lists stripped. `nil` when no overview is available.
     private var descriptionBlurb: String? {
-        guard let text = substance.overview?.text, !text.isEmpty else { return nil }
+        guard let text = substance.overview?.displayText, !text.isEmpty else { return nil }
         let lead = Self.leadingSentence(Self.stripParentheticals(text))
         return lead.isEmpty ? nil : lead
     }

@@ -11987,7 +11987,7 @@ def apply_translations(
     for lang, table in (extra_languages or {}).items():
         for key, entry in strings.items():
             value = table.get(key)
-            if value is None:
+            if not value:  # absent, or an empty string still awaiting its translation
                 continue
             locs = entry.setdefault("localizations", {})
             if isinstance(value, tuple):
@@ -12004,7 +12004,7 @@ def apply_translations(
         if key.strip() and "localizations" not in entry and key not in translations
     ]
 
-    catalog_path.write_text(serialize_catalog(data), encoding="utf-8")
+    catalog_path.write_text(serialize_catalog(data), encoding="utf-8", newline="\n")
     return translated_count, added, missing
 
 
@@ -12099,6 +12099,7 @@ def canonicalize_catalogs(project_path: Path, languages=CANONICAL_LANGUAGES) -> 
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "localization"))
 from ja_moa_translations import JA_MOA  # noqa: E402
+from ja_overview_translations import JA_OVERVIEW  # noqa: E402
 from ja_translations import JA  # noqa: E402
 
 try:
@@ -12168,6 +12169,7 @@ EXTRA_LANGUAGES = {
 }
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")  # a Windows console defaults to a legacy code page
     project_root = Path(__file__).resolve().parent
 
     # Brand-new strings added from the CLI that Xcode hasn't extracted into the
@@ -15598,14 +15600,36 @@ if __name__ == "__main__":
                 },
             }
             for source, text in sorted(JA_MOA.items(), key=lambda pair: pair[0].casefold())
+            if text
         },
         "version": "1.0",
     }
     (project_root / "Piru/MechanismOfAction.xcstrings").write_text(
-        serialize_catalog(mechanism_catalog), encoding="utf-8"
+        serialize_catalog(mechanism_catalog), encoding="utf-8", newline="\n"
     )
-    print(f"Japanese mechanism strings: {len(JA_MOA)}")
+    print(
+        f"Japanese mechanism strings: {sum(1 for text in JA_MOA.values() if text)} of {len(JA_MOA)}"
+    )
     print(f"Korean mechanism strings: {sum(1 for source in JA_MOA if source in KO_MOA)}")
+
+    print()
+    print("--- Substance overview catalog ---")
+    overview_catalog = {
+        "sourceLanguage": "en",
+        "strings": {
+            source: {
+                "extractionState": "manual",
+                "localizations": {"ja": {"stringUnit": {"state": "translated", "value": text}}},
+            }
+            for source, text in sorted(JA_OVERVIEW.items(), key=lambda pair: pair[0].casefold())
+            if text
+        },
+        "version": "1.0",
+    }
+    (project_root / "Piru/SubstanceOverview.xcstrings").write_text(
+        serialize_catalog(overview_catalog), encoding="utf-8", newline="\n"
+    )
+    print(f"Japanese overviews: {len(overview_catalog['strings'])} of {len(JA_OVERVIEW)}")
 
     # Hand the catalogs back to Xcode to re-collate every key into its
     # canonical order, which stops the IDE from churning the file on the next
