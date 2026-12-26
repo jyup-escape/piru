@@ -28,25 +28,25 @@ JA_OVERVIEW: dict[str, str] = {
     "フェンタニルはアニリドピペリジン系に分類される合成オピオイドで、1960年にポール・ヤンセンによって初めて合成され、1968年に米国で医療用途が承認されました。モルヒネの約50〜100倍の鎮痛作用を持ち、臨床では突出痛を伴うがん疼痛の治療や手術中の鎮痛に使用されます。違法薬物市場では、特にヘロインに混入されるほか、コカインやメタンフェタミンなどにも混入されていることがあり、その極めて強い作用によって、意図しない過量摂取や死亡事故が数多く発生しています。",
     # Alprazolam / アルプラゾラム（dosewiki）
     "Alprazolam is a fast-acting depressant of the triazolobenzodiazepine class. Developed by Jackson Hester Jr. at the Upjohn Company, it was patented in 1971 and approved for medical use in the United States in 1981. It is widely prescribed for the management of anxiety and panic disorders and remains one of the most commonly prescribed medications in the U.S. Regular or excessive use can lead to physical dependence and addiction.":
-    "",
+    "アルプラゾラムはトリアゾロベンゾジアゼピン系に分類される即効性の中枢神経抑制薬です。アップジョン社のジャクソン・ヘスター・ジュニアによって開発され、1971年に特許を取得し、1981年に米国で医療用途が承認されました。不安障害やパニック障害の治療に広く処方されており、現在も米国で最も処方頻度の高い薬剤の一つです。継続的な使用や過剰な使用は、身体的依存や薬物依存につながる可能性があります。",
     # Alcohol / エタノール（dosewiki）
     "Alcohol (ethanol) is a central nervous system depressant and one of the most widely used psychoactive substances in human history, with evidence of consumption dating back thousands of years. It acts primarily through GABAergic mechanisms to produce anxiolytic, euphoriant, and sedative effects. At common doses, alcohol reduces inhibition and increases sociability, while higher doses can cause blackouts and potentially fatal respiratory depression. Despite its legal status in most countries, alcohol carries significant addiction potential and causes serious physical and psychological harm with chronic heavy use.":
-    "",
+    "アルコール（エタノール）は中枢神経抑制薬であり、人類の歴史において最も広く使用されてきた精神作用物質の一つです。その摂取の証拠は数千年前にまで遡ります。主にGABA作動性の作用機序を通じて、不安を和らげる作用、多幸感、鎮静作用をもたらします。一般的な摂取量では抑制が弱まり、社交性が高まる一方、過剰摂取すると記憶の欠落（ブラックアウト）や、生命を脅かす呼吸抑制を引き起こすおそれがあります。多くの国で合法とされているものの、依存性が高く、長期にわたる大量摂取は身体的・精神的に深刻な健康被害をもたらします",
     # Lisdexamfetamine / リスデキサンフェタミン（dosewiki）
     "Lisdexamfetamine is a central nervous system stimulant of the amphetamine class, designed as a prodrug of dextroamphetamine. First approved by the FDA in 2007, it was specifically formulated to deter non-oral abuse by requiring metabolic conversion to release its active component. Prescribed for ADHD and binge eating disorder, it produces typical amphetamine effects including stimulation, focus enhancement, and euphoria, but with slower onset and longer duration than conventional amphetamines. Despite its anti-abuse design, it retains significant dependence potential.":
-    "",
+    "リスデキサンフェタミンはアンフェタミン系に分類される中枢神経刺激薬で、デキストロアンフェタミンのプロドラッグとして設計されています。2007年に米国食品医薬品局（FDA）の承認を初めて取得し、体内で代謝されて活性成分に変換される必要があることから、経口以外の方法による乱用を抑制する目的で開発されました。ADHD（注意欠如・多動症）や過食性障害の治療に処方され、覚醒作用、集中力の向上、多幸感など、一般的なアンフェタミン系薬剤と同様の作用を示しますが、従来のアンフェタミン系薬剤と比べて作用の発現が緩やかで、持続時間が長いのが特徴です。乱用防止を意図した設計であるものの、依存を引き起こす可能性は依然として高く残っています。",
     # Sertraline / セルトラリン（dosewiki）
     "Sertraline is an antidepressant of the selective serotonin reuptake inhibitor (SSRI) class, sold under brand names including Zoloft and Lustral. Developed by Pfizer and approved for medical use in 1991, it is prescribed for major depressive disorder, anxiety disorders, obsessive-compulsive disorder, panic disorder, and other psychiatric conditions. Sertraline became one of the most commonly prescribed psychotropic medications worldwide and is included on the World Health Organization's List of Essential Medicines.":
     "",
     # Diazepam / ジアゼパム（dosewiki）
     "Diazepam is a long-acting benzodiazepine first patented in 1959 by Hoffmann-La Roche and launched in 1963. It is widely regarded as the prototypical benzodiazepine against which others in its class are measured. Prescribed for anxiety disorders, seizures, alcohol withdrawal, muscle spasms, and insomnia, it became one of the most frequently prescribed medications in the world, ranking as the best-selling medication in the United States from 1968 to 1982.":
-    "",
+    "ジアゼパムは長時間作用型のベンゾジアゼピン系薬剤で、1959年にホフマン・ラ・ロシュ社によって特許が取得され、1963年に発売されました。同系統の薬剤を評価する際の基準となる代表的なベンゾジアゼピンとして広く知られています。不安障害、てんかん発作、アルコール離脱症状、筋痙攣、不眠症などの治療に処方され、世界で最も処方頻度の高い薬剤の一つとなりました。1968年から1982年にかけては、米国で最も売れた医薬品でした。",
     # LSD（dosewiki）
     "LSD is a semisynthetic psychedelic of the lysergamide class, first synthesized by Albert Hofmann in 1938 from ergot alkaloids, with its psychoactive properties discovered in 1943. It is perhaps the most widely researched and culturally influential psychedelic substance, having played a central role in the 1960s counterculture movement. LSD is among the most potent psychoactive compounds known, producing effects at microgram doses. It is considered non-addictive with extremely low toxicity relative to dose.":
     "LSDは、ライセルガミド系の半合成サイケデリック（幻覚剤）であり、1938年にアルバート・ホフマンが麦角アルカロイドから初めて合成し、1943年にその精神作用が発見されました。おそらく最も広く研究され、文化的な影響力を持つ幻覚剤であり、1960年代のカウンターカルチャー運動において中心的な役割を果たしました。LSDは、知られている中で最も強力な精神作用物質の一つであり、マイクログラム単位の投与量で効果をもたらします。依存性はないとされており、投与量に対する毒性も極めて低いと考えられています。",
     # Amphetamine / アンフェタミン（dosewiki）
     "Amphetamine is a central nervous system stimulant of the substituted phenethylamine class, first discovered in 1887 by Lazăr Edeleanu. It exists as two enantiomers, levoamphetamine and dextroamphetamine, and serves as the parent compound of its own structural class. Prescribed clinically for ADHD and narcolepsy, it is also used recreationally for its euphoriant and wakefulness-promoting properties.":
-    "",
+    "アンフェタミンは、置換フェネチルアミン系に分類される中枢神経刺激薬で、1887年にラザール・エデレアヌによって初めて発見されました。レボアンフェタミンとデキストロアンフェタミンの2つの鏡像異性体が存在し、それ自体が独立した構造クラスの基本骨格となっています。臨床ではADHD（注意欠如・多動症）やナルコレプシーの治療に処方されるほか、多幸感や覚醒作用を目的として娯楽目的で使用されることもあります。",
     # DMT / ジメチルトリプタミン（dosewiki）
     "DMT is a naturally occurring psychedelic of the tryptamine class, found widely throughout the plant and animal kingdoms, including in trace amounts in humans. Richard Manske first synthesized it in 1931, and South American entheogenic traditions have used it for millennia. When vaporized, DMT produces an exceptionally intense but brief psychedelic experience. It can also be taken orally alongside a monoamine oxidase inhibitor, as in traditional ayahuasca preparations.":
     "",

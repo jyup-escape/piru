@@ -12011,6 +12011,32 @@ def apply_translations(
 CANONICAL_LANGUAGES = ("zh-Hans", "zh-Hant", "es", "es-ES", "ko", "ja", "fr", "pt-BR", "ru", "tr")
 
 
+def japanese_names_swift(names: dict[str, str]) -> str:
+    """The Swift table of the Japanese substance names in `ja_name_translations.py`."""
+    rows = sorted((name.lower(), text.strip()) for name, text in names.items() if text.strip())
+    if len({name for name, _ in rows}) != len(rows):
+        raise ValueError("ja_name_translations.py: two keys differ only in case")
+
+    def literal(text: str) -> str:
+        if any(ord(character) < 32 for character in text):
+            raise ValueError(f"ja_name_translations.py: control character in {text!r}")
+        return '"' + text.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+    body = "".join(f"        {literal(name)}: {literal(text)},\n" for name, text in rows)
+    return (
+        "/// Japanese substance titles the bundled database lacks or that correct its own, by lowercased\n"
+        "/// canonical name. Written by `translate_catalog.py` from\n"
+        "/// `localization/ja_name_translations.py`; edit that table, not this file.\n"
+        "nonisolated enum JapaneseSubstanceNames {\n"
+        + (
+            f"    static let names: [String: String] = [\n{body}    ]\n"
+            if body
+            else "    static let names: [String: String] = [:]\n"
+        )
+        + "}\n"
+    )
+
+
 def canonicalize_catalogs(project_path: Path, languages=CANONICAL_LANGUAGES) -> bool:
     """Let Xcode re-collate every catalog key into its canonical order.
 
@@ -12099,6 +12125,7 @@ def canonicalize_catalogs(project_path: Path, languages=CANONICAL_LANGUAGES) -> 
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "localization"))
 from ja_moa_translations import JA_MOA  # noqa: E402
+from ja_name_translations import JA_NAMES  # noqa: E402
 from ja_overview_translations import JA_OVERVIEW  # noqa: E402
 from ja_translations import JA  # noqa: E402
 
@@ -15630,6 +15657,13 @@ if __name__ == "__main__":
         serialize_catalog(overview_catalog), encoding="utf-8", newline="\n"
     )
     print(f"Japanese overviews: {len(overview_catalog['strings'])} of {len(JA_OVERVIEW)}")
+
+    (project_root / "Piru/Data/Services/JapaneseSubstanceNames.swift").write_text(
+        japanese_names_swift(JA_NAMES), encoding="utf-8", newline="\n"
+    )
+    print(
+        f"Japanese substance names: {sum(1 for t in JA_NAMES.values() if t.strip())} of {len(JA_NAMES)}"
+    )
 
     # Hand the catalogs back to Xcode to re-collate every key into its
     # canonical order, which stops the IDE from churning the file on the next

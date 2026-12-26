@@ -226,16 +226,19 @@ extension SubstanceStore {
             if id < 0 || personalIDs.contains(id) { return true }
             return idToSubstance[id]?.isVisibleInMedicalSearch == true
         }
+        let looseKana = KanaQuery.looseKey(for: q)
         let hangulStem = HangulQuery.stem(of: q)
         func startsWithQuery(_ key: String) -> Bool {
             if key.hasPrefix(q) || kanaAlternatives.contains(where: key.hasPrefix) { return true }
             if compactQ.count >= 2, compactNormalized(key).hasPrefix(compactQ) { return true }
+            if let looseKana, KanaQuery.looseKey(for: key)?.hasPrefix(looseKana) == true { return true }
             guard let hangulStem else { return false }
             return HangulQuery.jamo(of: key)?.starts(with: hangulStem) ?? false
         }
 
         func containsQuery(_ key: String) -> Bool {
             if key.contains(q) || kanaAlternatives.contains(where: { key.contains($0) }) { return true }
+            if let looseKana, KanaQuery.looseKey(for: key)?.contains(looseKana) == true { return true }
             return compactQ.count >= 3 && compactNormalized(key).contains(compactQ)
         }
 
@@ -404,7 +407,8 @@ extension SubstanceStore {
 /// Search the text as typed first, then try its full-width hiragana and
 /// katakana equivalents. Uses pure Unicode scalar math so hiragana↔katakana
 /// and halfwidth↔fullwidth folding match identically on Apple platforms and
-/// Android ICU. Keeps voicing marks, so タ and ダ stay distinct.
+/// Android ICU. Keeps voicing marks, so タ and ダ stay distinct. A small kana typed
+/// full size (ボルズイ for ボルズィ) matches in the prefix and contains tiers.
 nonisolated enum KanaQuery {
     static func alternatives(for query: String) -> [String] {
         guard query.unicodeScalars.contains(where: isKana) else { return [] }
@@ -413,6 +417,27 @@ nonisolated enum KanaQuery {
         let katakana = convert(fullWidth, toKatakana: true)
         var seen: Set = [query]
         return [fullWidth, hiragana, katakana].filter { seen.insert($0).inserted }
+    }
+
+    /// `text` as full-width katakana with every small kana full size, or `nil`
+    /// when it holds no kana.
+    static func looseKey(for text: String) -> String? {
+        guard text.unicodeScalars.contains(where: isKana) else { return nil }
+        var view = String.UnicodeScalarView()
+        for scalar in convert(normalizeFullWidth(text), toKatakana: true).unicodeScalars {
+            view.append(fullSize(scalar))
+        }
+        return String(view)
+    }
+
+    private static func fullSize(_ scalar: Unicode.Scalar) -> Unicode.Scalar {
+        switch scalar.value {
+        // ァィゥェォ, ッ, ャュョ, ヮ: each full-size kana follows its small one.
+        case 0x30A1, 0x30A3, 0x30A5, 0x30A7, 0x30A9, 0x30C3, 0x30E3, 0x30E5, 0x30E7, 0x30EE:
+            Unicode.Scalar(scalar.value + 1) ?? scalar
+        default:
+            scalar
+        }
     }
 
     static func isKana(_ scalar: Unicode.Scalar) -> Bool {
