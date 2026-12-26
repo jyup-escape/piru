@@ -1,7 +1,226 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-
+    "1V-LSD is a synthetic psychedelic of the lysergamide class and a structural analogue of LSD, featuring a valeryl group bound to the indole nitrogen. It first appeared in mid-2021 as a research chemical following the German scheduling of 1cP-LSD. 1V-LSD is theorized to act as a prodrug for LSD, and user reports describe its subjective effects as near-identical to those of LSD and 1P-LSD." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1V-LSDは、リゼルガミド系に分類される合成幻覚剤で、LSDの構造類似体です。インドール窒素にバレロイル基が結合していることが特徴で、2021年半ばにドイツで1cP-LSDが規制対象となった後、研究用化学物質として初めて市場に登場しました。体内でLSDに変換されるプロドラッグとして作用すると考えられており、動物実験でもLSDへの変換を示唆する結果が報告されています。使用者からは、LSDや1P-LSDと非常によく似た主観的作用が報告されていますが、ヒトにおける代謝や薬理作用については、さらなる研究が必要です。"
+          }
+        }
+      }
     },
+    "Bromazepam is a benzodiazepine patented in 1961 by Roche and approved for medical use in 1974. It is primarily prescribed as an anxiolytic for treating anxiety and panic disorders, and is occasionally used as a premedicant prior to minor surgery. Compared to other classical benzodiazepines, bromazepam is noted for being less sedating at typical doses while producing greater muscle relaxation. Some experts suggest it carries elevated abuse potential due to its rapid onset of action." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブロマゼパムは、1961年にロシュ社によって特許が取得され、1974年に医療用途として承認されたベンゾジアゼピン系薬剤です。主に抗不安薬として、不安障害やパニック障害の治療に処方されるほか、小規模な外科手術の前投薬として使用されることもあります。従来のベンゾジアゼピン系薬剤と比較すると、一般的な用量では鎮静作用が比較的弱い一方、筋弛緩作用が強いとされています。また、作用の発現が速いことから、乱用されるリスクが比較的高いと指摘する専門家もいます。"
+          }
+        }
+      }
+    },
+    "Brotizolam is a sedative-hypnotic of the thienotriazolodiazepine class, a benzodiazepine analog patented in 1974 and introduced into medical use in 1984. It is prescribed for short-term treatment of severe insomnia in parts of Europe, Israel, and Japan. Brotizolam is notable for its exceptional potency and rapid elimination, producing effects comparable to triazolam and midazolam. As with other benzodiazepines, it carries risks of respiratory depression when combined with other depressants, as well as amnesia and habit formation." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブロチゾラムは、チエノトリアゾロジアゼピン系に分類される鎮静催眠薬で、1974年に特許が取得され、1984年に医療用途として導入されたベンゾジアゼピン類似薬です。日本、イスラエル、ヨーロッパの一部地域では、重度の不眠症に対する短期治療薬として処方されています。高い薬理活性と速やかな消失が特徴で、トリアゾラムやミダゾラムに類似した作用を示します。他のベンゾジアゼピン系薬剤と同様に、アルコールや他の中枢神経抑制薬との併用による呼吸抑制、健忘、依存形成などのリスクがあります。"
+          }
+        }
+      }
+    },
+    "Bupropion is a cathinone used clinically to treat major depressive disorder and to aid smoking cessation. It is also often used off-label for seasonal affective disorder and attention deficit hyperactivity disorder (ADHD), and it is sometimes used recreationally for its deliriant-like and stimulating effects. It is a norepinephrine-dopamine reuptake inhibitor (NDRI) and a nicotinic acetylcholine receptor antagonist. Its deliriant-like effects may arise from its antagonism of nicotinic acetylcholine receptors." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブプロピオンは、カチノン系に分類される薬剤で、臨床的には大うつ病性障害の治療や禁煙補助に使用されます。また、季節性感情障害や注意欠如・多動症（ADHD）の治療にも適応外で処方されることがあります。せん妄様作用や中枢神経刺激作用を目的として娯楽的に使用されるケースもあります。ノルアドレナリン・ドーパミン再取り込み阻害薬（NDRI）として作用すると同時に、ニコチン性アセチルコリン受容体を遮断します。せん妄に似た作用は、このニコチン性アセチルコリン受容体への拮抗作用によって生じる可能性があると考えられています。"
+          }
+        }
+      }
+    },
+    "Cocaine is a tropane alkaloid stimulant derived from the leaves of coca plants native to South America. It has a long history of medical use as a topical anesthetic owing to its intrinsic vasoconstrictor properties and voltage-gated sodium channel inhibition, though its high abuse potential has largely supplanted this role. Cocaine functions as a serotonin–norepinephrine–dopamine reuptake inhibitor, producing euphoria and heightened alertness. It is notably cardiotoxic and carries a significant potential for compulsive redosing and addiction." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コカインは、南米原産のコカの木の葉から抽出されるトロパンアルカロイド系の興奮剤です。本来持っている血管収縮作用と電位依存性ナトリウムチャネル阻害作用により、局所麻酔薬として長い医療用の歴史を持っていますが、乱用リスクの高さから、現在その役割は大部分が取って代わられています。コカインはセロトニン・ノルアドレナリン・ドパミンの再取り込み阻害薬として働き、強い高揚感と覚醒状態をもたらします。特筆すべきことに心毒性があり、強迫的な再投与や依存を引き起こす高いリスクを伴います。"
+          }
+        }
+      }
+    },
+    "Dextromethorphan (DXM) is a morphinan-class dissociative commonly found in over-the-counter cough suppressants. First approved by the FDA in 1957, it acts primarily as a prodrug, with most dissociative effects mediated by its metabolite dextrorphan through NMDA receptor antagonism. Despite its structural similarity to opioids like codeine, dextromethorphan lacks significant mu-opioid receptor activity. Its widespread availability in household cold medicines has made it one of the most accessible dissociatives, contributing to its prevalence as a recreationally misused substance." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デキストロメトルファン（DXM）は、市販の鎮咳薬によく含まれているモルフィナン系の解離性物質です。1957年にFDA（米国食品医薬品局）によって最初に承認され、主にプロドラッグとして作用し、その解離作用のほとんどは代謝物であるデキストロファンがNMDA受容体を拮抗することによってもたらされます。コデインなどのオピオイドと化学構造が似ているにもかかわらず、デキストロメトルファンには顕著なμオピオイド受容体活性がありません。家庭用の総合感冒薬などに広く含まれているため、最も入手しやすい解離性物質の一つとなっており、娯楽目的での乱用物質として広まる一因となっています。"
+          }
+        }
+      }
+    },
+    "Disclaimer: The dosage information on this website has been compiled from user reports and various sources for educational purposes only, and does not constitute a recommendation; accuracy should be cross-verified against other sources before use.\n\nMethylhexanamine (also known as 1,3-dimethylamylamine, 1,3-DMAA, and 2-amino-4-methylhexane) is a lesser-known novel stimulant of the amine class. It is structurally similar to amphetamine and is most commonly known for its inclusion in dietary supplements related to resistance training. It is generally believed to act by elevating levels of the neurotransmitters epinephrine, norepinephrine, and, to a lesser extent, dopamine in the brain." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "免責事項：本ウェブサイトに掲載されている用量情報は、教育目的でユーザーからの報告やさまざまな情報源をもとにまとめたものであり、使用を推奨するものではありません。実際に使用する前に、他の情報源と照合して正確性を確認してください。メチルヘキサンアミン（1,3-ジメチルアミルアミン、1,3-DMAA、2-アミノ-4-メチルヘキサンとも呼ばれる）は、アミン系に分類される、あまり知られていない新規の興奮剤です。アンフェタミンと構造が類似しており、主に筋力トレーニング向けの栄養補助食品に配合される成分として知られています。脳内の神経伝達物質であるエピネフリン（アドレナリン）、ノルエピネフリン（ノルアドレナリン）、およびそれより少ない程度のドーパミンの濃度を上昇させることで作用すると一般的に考えられています。"
+          }
+        }
+      }
+    },
+    "Fentanyl is a synthetic opioid of the anilidopiperidine class first synthesized by Paul Janssen in 1960 and approved for medical use in the United States in 1968. It is approximately 50 to 100 times more potent than morphine and is used clinically for breakthrough cancer pain and intraoperative analgesia. Fentanyl is widely encountered as an adulterant in illicit drug supplies, particularly heroin, though also as an adulterant in other substances like cocaine and methamphetamine, where its extreme potency has contributed to numerous accidental overdoses and fatalities." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フェンタニルはアニリドピペリジン系に分類される合成オピオイドで、1960年にポール・ヤンセンによって初めて合成され、1968年に米国で医療用途が承認されました。モルヒネの約50〜100倍の鎮痛作用を持ち、臨床では突出痛を伴うがん疼痛の治療や手術中の鎮痛に使用されます。違法薬物市場では、特にヘロインに混入されるほか、コカインやメタンフェタミンなどにも混入されていることがあり、その極めて強い作用によって、意図しない過量摂取や死亡事故が数多く発生しています。"
+          }
+        }
+      }
+    },
+    "Flunitrazepam is a potent depressant of the nitro-benzodiazepine class, first synthesized in 1972 by Hoffmann-La Roche. Approximately ten times more potent by weight than diazepam, it produces pronounced hypnotic, sedative, anxiolytic, and amnesic effects. It is prescribed in some countries for short-term insomnia treatment and as a preoperative sedative. Flunitrazepam is particularly associated with anterograde amnesia and carries significant habit-forming potential." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フルニトラゼパムはニトロベンゾジアゼピン系の強力な中枢神経抑制薬であり、1972年にホフマン・ラ・ロシュ社によって初めて合成されました。重量あたりでジアゼパムの約10倍の効力を持ち、顕著な催眠、鎮静、抗不安、および健忘作用を引き起こします。一部の国では、不眠症の短期治療や手術前の鎮静薬として処方されています。フルニトラゼパムは特に前向性健忘との関連性が深く、強い習慣性（依存性）のリスクを伴います。"
+          }
+        }
+      }
+    },
+    "Gabapentin is a depressant substance of the gabapentinoid class and a structural analogue of the neurotransmitter GABA. Originally developed in the 1970s to treat epilepsy, it was first approved in the United States in 1993 and is now widely prescribed for neuropathic pain, postherpetic neuralgia, and partial-onset seizures. Its anxiolytic, sedative, and mildly euphoriant properties have led to recreational use, though tolerance is known to develop rapidly." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガバペンチンは、ガバペンチノイド系に分類される中枢神経抑制作用を持つ薬剤で、神経伝達物質GABA（γ-アミノ酪酸）の構造類似体です。1970年代にてんかんの治療薬として開発され、1993年に米国で初めて承認されました。現在では、神経障害性疼痛、帯状疱疹後神経痛、部分発作の治療などに広く処方されています。抗不安作用や鎮静作用に加え、軽度の多幸感をもたらすことがあり、娯楽目的で使用されるケースもありますが、耐性が比較的早く形成されることが知られています。"
+          }
+        }
+      }
+    },
+    "High-tier thienodiazepine (originally pressed into 'Fanax' bars) delivering consistent euphoria, creative immersion (attenuated with repeated use), and reliable sleep sedation. Shines best at mid-level doses, as higher doses become overly sedating, floppy, clumsy, and uncoordinated." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高品質なチエノジアゼピン系薬剤（当初は『Fanax』という名称の錠剤としてプレス加工されていた）。安定した多幸感や創造的な没入感をもたらし、睡眠時には安定した鎮静作用を発揮する。創造的な没入感は反復使用によって弱まる傾向がある。中程度の用量で最も効果を発揮する一方、高用量では鎮静作用が過度に強まり、脱力感や不器用さ、運動協調性の低下が生じる。"
+          }
+        }
+      }
+    },
+    "Ketamine is a dissociative anesthetic of the arylcyclohexylamine class, developed in the early 1960s by Parke-Davis Laboratories as a replacement for phencyclidine (PCP). Widely employed in both human and veterinary medicine, it is considered the archetypal dissociative substance. Recreational use became widespread through the 1990s rave and nightclub scenes. More recently, it has attracted significant clinical interest for its ability to rapidly alleviate treatment-resistant depression and suicidal ideation." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ケタミンは、アリールシクロヘキシルアミン系に分類される解離性麻酔薬で、フェンシクリジン（PCP）の代替薬として、1960年代初頭にパーク・デービス社の研究所で開発されました。人間と動物の両方の医療現場で広く使用されており、代表的な解離性物質として知られています。1990年代にはレイブやナイトクラブのシーンを通じて娯楽目的での使用が広まりました。近年では、治療抵抗性うつ病や自殺念慮を速やかに軽減する可能性があることから、臨床研究において大きな注目を集めています。"
+          }
+        }
+      }
+    },
+    "LSD is a semisynthetic psychedelic of the lysergamide class, first synthesized by Albert Hofmann in 1938 from ergot alkaloids, with its psychoactive properties discovered in 1943. It is perhaps the most widely researched and culturally influential psychedelic substance, having played a central role in the 1960s counterculture movement. LSD is among the most potent psychoactive compounds known, producing effects at microgram doses. It is considered non-addictive with extremely low toxicity relative to dose." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LSDは、ライセルガミド系の半合成サイケデリック（幻覚剤）であり、1938年にアルバート・ホフマンが麦角アルカロイドから初めて合成し、1943年にその精神作用が発見されました。おそらく最も広く研究され、文化的な影響力を持つ幻覚剤であり、1960年代のカウンターカルチャー運動において中心的な役割を果たしました。LSDは、知られている中で最も強力な精神作用物質の一つであり、マイクログラム単位の投与量で効果をもたらします。依存性はないとされており、投与量に対する毒性も極めて低いと考えられています。"
+          }
+        }
+      }
+    },
+    "MDMA is a classical entactogen of the substituted amphetamine class, first developed in 1912 by the pharmaceutical company Merck. It remained largely obscure until the 1970s, when it gained recognition in underground psychotherapy circles before spreading into nightlife and rave culture. Now one of the most popular recreational drugs worldwide, it is known for producing strong feelings of empathy, emotional closeness, and stimulation. Tablets sold as \"ecstasy\" frequently contain adulterants or other substances entirely." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MDMAは、置換アンフェタミン系の代表的なエンタクトゲンであり、1912年に製薬会社メルクによって初めて開発された。1970年代に至るまでほとんど無名であったが、その後アンダーグラウンドの心理療法界で認知されるようになり、やがてナイトライフやレイブカルチャーへと広がっていった。現在では世界中で最も人気のある娯楽用薬物の1つであり、強い共感、情緒的な親密さ、および高揚感をもたらすことで知られている。「エクスタシー」として販売される錠剤には、頻繁に混ぜ物や、あるいは全く別の物質が含まれている。"
+          }
+        }
+      }
+    },
+    "Methamphetamine is a potent synthetic stimulant of the substituted amphetamine class. First synthesized in 1893 by Japanese chemist Nagayoshi Nagai, it saw widespread use during World War II to combat fatigue and was later prescribed for obesity and attention deficit disorder under the brand name Desoxyn. Because it is more lipid-soluble than amphetamine, it enters the brain faster. Methamphetamine carries a significant risk of addiction and remains widely used as a street drug." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メタンフェタミンは、置換アンフェタミン系に分類される強力な合成中枢神経刺激薬です。1893年に日本の化学者・長井長義によって初めて合成され、第二次世界大戦中には疲労を軽減する目的で広く使用されました。その後、デソキシン（Desoxyn）の商品名で、肥満症や注意欠如障害の治療薬として処方されていました。アンフェタミンよりも脂溶性が高いため、脳内へより速く移行します。依存症を引き起こすリスクが非常に高く、現在も違法薬物として広く乱用されています。"
+          }
+        }
+      }
+    },
+    "Methylphenidate is a central nervous system stimulant of the phenidate class. First synthesized in 1944, it became one of the most widely prescribed medications for attention deficit hyperactivity disorder (ADHD) and narcolepsy, marketed under brands such as Ritalin and Concerta. Outside clinical settings, it is used recreationally and as a cognitive enhancer, though its stimulant and euphoric effects are generally considered less pronounced than those of amphetamines." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メチルフェニデートは、フェニデート系に分類される中枢神経刺激薬です。1944年に初めて合成され、現在では注意欠如・多動症（ADHD）やナルコレプシーの治療薬として広く処方されており、リタリン（Ritalin）やコンサータ（Concerta）などの商品名で販売されています。医療目的以外では、娯楽目的や認知機能の向上を目的として使用されることもありますが、覚醒作用や多幸感は一般にアンフェタミン系薬剤よりも弱いとされています。"
+          }
+        }
+      }
+    },
+    "Prazepam is a long-acting 1,4-benzodiazepine anxiolytic that functions almost entirely as a prodrug for desmethyldiazepam (nordiazepam). Compared with oral diazepam or clorazepate, desmethyldiazepam appears slowly in plasma after prazepam ingestion, reaching peak concentrations around 6 hours and producing a more gradual onset of subjective sedation. Its prolonged elimination reflects the long half-life of desmethyldiazepam (averaging roughly 70 hours), leading to steady accumulation during repeated daily dosing." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラゼパムは、長時間作用型の1,4-ベンゾジアゼピン系抗不安薬で、主に活性代謝物であるデスメチルジアゼパム（ノルジアゼパム）へ代謝されるプロドラッグとして作用します。経口投与後、デスメチルジアゼパムはジアゼパムやクロラゼプ酸と比較して緩やかに血中に現れ、投与から約6時間後に最高血中濃度に達するため、鎮静作用も比較的緩やかに発現します。作用が長時間持続するのは、デスメチルジアゼパムの消失半減期が長く、平均約70時間に及ぶためです。そのため、連日服用を続けると体内に薬物が蓄積していきます。"
+          }
+        }
+      }
+    },
+    "Ranked #23 (no standalone report); straightforward sleep aid." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CBN（カンナビノール）は、大麻草に含まれるカンナビノイドの一種で、主にTHC（テトラヒドロカンナビノール）が酸化・分解する過程で生成されます。CB1・CB2受容体との相互作用が確認されており、鎮静作用や睡眠への影響が研究されています。睡眠補助を目的とした製品にも使用されていますが、ヒトを対象とした臨床研究は限られており、CBN単体による睡眠促進効果は科学的に十分立証されていません。"
+          }
+        }
+      }
+    },
+    "Risperidone (also known as Risperdal) is an atypical antipsychotic medication of the benzisoxazole chemical class. Risperidone is prescribed for bipolar disorder, autism, and psychotic disorders, such as in schizophrenia. It is sometimes used as a sedative to reduce the effects of psychedelics like LSD and to induce sleepiness. Benzodiazepines are also used for this purpose." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リスペリドン（リスペルダルとしても知られる）は、ベンゾイソキサゾール系の非定型抗精神病薬です。リスペリドンは、双極性障害、自閉症、および統合失調症などの精神病性障害に対して処方されます。LSDなどの幻覚剤の効果を弱めたり、眠気を誘発したりするための鎮静剤として使用されることもあります。ベンゾジアゼピン系薬剤もこの目的で使用されます。"
+          }
+        }
+      }
+    },
+    "Tramadol is a synthetic opioid analgesic of the phenylpropylamine class, structurally related to codeine and morphine. Developed in 1962 by German pharmaceutical company Grünenthal GmbH and launched commercially in 1977, it is widely prescribed for moderate to moderately severe pain. Tramadol is distinguished by its atypical dual mechanism, acting as both a weak μ-opioid receptor agonist and a serotonin-norepinephrine reuptake inhibitor (SNRI), with roughly one-tenth the potency of morphine. It is listed among the WHO's Essential Medicines." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラマドールはフェニルプロピルアミン系の合成オピオイド鎮痛薬であり、構造的にはコデインやモルヒネと関連している。1962年にドイツの製薬会社グリュネントール社によって開発され、1977年に市販が開始されて以来、中等度から中等度以上の痛みの治療薬として広く処方されている。トラマドールは、弱いμオピオイド受容体作動薬とセロトニン・ノルアドレナリン再取り込み阻害薬（SNRI）の両方として作用するという非定型的な二重のメカニズムによって特徴づけられ、その効力はモルヒネのおよそ10分の1である。世界保健機関（WHO）の必須医薬品リストに収載されている。"
+          }
+        }
+      }
+    }
+  },
   "version" : "1.0"
 }
