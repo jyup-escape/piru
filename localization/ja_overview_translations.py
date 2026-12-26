@@ -15,7 +15,7 @@
 JA_OVERVIEW: dict[str, str] = {
     # MDMA / メチレンジオキシメタンフェタミン（dosewiki）
     "MDMA is a classical entactogen of the substituted amphetamine class, first developed in 1912 by the pharmaceutical company Merck. It remained largely obscure until the 1970s, when it gained recognition in underground psychotherapy circles before spreading into nightlife and rave culture. Now one of the most popular recreational drugs worldwide, it is known for producing strong feelings of empathy, emotional closeness, and stimulation. Tablets sold as \"ecstasy\" frequently contain adulterants or other substances entirely.":
-    "",
+    "MDMAは、置換アンフェタミン系の代表的なエンタクトゲンであり、1912年に製薬会社メルクによって初めて開発された。1970年代に至るまでほとんど無名であったが、その後アンダーグラウンドの心理療法界で認知されるようになり、やがてナイトライフやレイブカルチャーへと広がっていった。現在では世界中で最も人気のある娯楽用薬物の1つであり、強い共感、情緒的な親密さ、および高揚感をもたらすことで知られている。「エクスタシー」として販売される錠剤には、頻繁に混ぜ物や、あるいは全く別の物質が含まれている。",
     # Methamphetamine / メタンフェタミン（dosewiki）
     "Methamphetamine is a potent synthetic stimulant of the substituted amphetamine class. First synthesized in 1893 by Japanese chemist Nagayoshi Nagai, it saw widespread use during World War II to combat fatigue and was later prescribed for obesity and attention deficit disorder under the brand name Desoxyn. Because it is more lipid-soluble than amphetamine, it enters the brain faster. Methamphetamine carries a significant risk of addiction and remains widely used as a street drug.":
     "",
@@ -27,7 +27,7 @@ JA_OVERVIEW: dict[str, str] = {
     "",
     # Cocaine / コカイン（dosewiki）
     "Cocaine is a tropane alkaloid stimulant derived from the leaves of coca plants native to South America. It has a long history of medical use as a topical anesthetic owing to its intrinsic vasoconstrictor properties and voltage-gated sodium channel inhibition, though its high abuse potential has largely supplanted this role. Cocaine functions as a serotonin–norepinephrine–dopamine reuptake inhibitor, producing euphoria and heightened alertness. It is notably cardiotoxic and carries a significant potential for compulsive redosing and addiction.":
-    "",
+    "コカインは、南米原産のコカの木の葉から抽出されるトロパンアルカロイド系の興奮剤です。本来持っている血管収縮作用と電位依存性ナトリウムチャネル阻害作用により、局所麻酔薬として長い医療用の歴史を持っていますが、乱用リスクの高さから、現在その役割は大部分が取って代わられています。コカインはセロトニン・ノルアドレナリン・ドパミンの再取り込み阻害薬として働き、強い高揚感と覚醒状態をもたらします。特筆すべきことに心毒性があり、強迫的な再投与や依存を引き起こす高いリスクを伴います。",
     # Bupropion / ブプロピオン（freeodwiki）
     "Bupropion is a cathinone used clinically to treat major depressive disorder and to aid smoking cessation. It is also often used off-label for seasonal affective disorder and attention deficit hyperactivity disorder (ADHD), and it is sometimes used recreationally for its deliriant-like and stimulating effects. It is a norepinephrine-dopamine reuptake inhibitor (NDRI) and a nicotinic acetylcholine receptor antagonist. Its deliriant-like effects may arise from its antagonism of nicotinic acetylcholine receptors.":
     "",
@@ -54,7 +54,7 @@ JA_OVERVIEW: dict[str, str] = {
     "",
     # LSD（dosewiki）
     "LSD is a semisynthetic psychedelic of the lysergamide class, first synthesized by Albert Hofmann in 1938 from ergot alkaloids, with its psychoactive properties discovered in 1943. It is perhaps the most widely researched and culturally influential psychedelic substance, having played a central role in the 1960s counterculture movement. LSD is among the most potent psychoactive compounds known, producing effects at microgram doses. It is considered non-addictive with extremely low toxicity relative to dose.":
-    "",
+    "LSDは、ライセルガミド系の半合成サイケデリック（幻覚剤）であり、1938年にアルバート・ホフマンが麦角アルカロイドから初めて合成し、1943年にその精神作用が発見されました。おそらく最も広く研究され、文化的な影響力を持つ幻覚剤であり、1960年代のカウンターカルチャー運動において中心的な役割を果たしました。LSDは、知られている中で最も強力な精神作用物質の一つであり、マイクログラム単位の投与量で効果をもたらします。依存性はないとされており、投与量に対する毒性も極めて低いと考えられています。",
     # Amphetamine / アンフェタミン（dosewiki）
     "Amphetamine is a central nervous system stimulant of the substituted phenethylamine class, first discovered in 1887 by Lazăr Edeleanu. It exists as two enantiomers, levoamphetamine and dextroamphetamine, and serves as the parent compound of its own structural class. Prescribed clinically for ADHD and narcolepsy, it is also used recreationally for its euphoriant and wakefulness-promoting properties.":
     "",
@@ -129,13 +129,13 @@ JA_OVERVIEW: dict[str, str] = {
     "",
     # Dextromethorphan / デキストロメトルファン（dosewiki）
     "Dextromethorphan (DXM) is a morphinan-class dissociative commonly found in over-the-counter cough suppressants. First approved by the FDA in 1957, it acts primarily as a prodrug, with most dissociative effects mediated by its metabolite dextrorphan through NMDA receptor antagonism. Despite its structural similarity to opioids like codeine, dextromethorphan lacks significant mu-opioid receptor activity. Its widespread availability in household cold medicines has made it one of the most accessible dissociatives, contributing to its prevalence as a recreationally misused substance.":
-    "",
+    "デキストロメトルファン（DXM）は、市販の鎮咳薬によく含まれているモルフィナン系の解離性物質です。1957年にFDA（米国食品医薬品局）によって最初に承認され、主にプロドラッグとして作用し、その解離作用のほとんどは代謝物であるデキストロファンがNMDA受容体を拮抗することによってもたらされます。コデインなどのオピオイドと化学構造が似ているにもかかわらず、デキストロメトルファンには顕著なμオピオイド受容体活性がありません。家庭用の総合感冒薬などに広く含まれているため、最も入手しやすい解離性物質の一つとなっており、娯楽目的での乱用物質として広まる一因となっています。",
     # Morphine / モルヒネ（dosewiki）
     "Morphine is the principal alkaloid of the opium poppy (Papaver somniferum) and the prototypical opioid analgesic. First isolated by Friedrich Sertürner in 1805, it has served as the foundation from which numerous semi-synthetic opioids have been derived. Morphine produces potent analgesia, euphoria, and sedation, and is used clinically for the management of moderate to severe pain. Its use carries significant risks of tolerance, physical dependence, and abuse.":
     "",
     # Tramadol / トラマドール（dosewiki）
     "Tramadol is a synthetic opioid analgesic of the phenylpropylamine class, structurally related to codeine and morphine. Developed in 1962 by German pharmaceutical company Grünenthal GmbH and launched commercially in 1977, it is widely prescribed for moderate to moderately severe pain. Tramadol is distinguished by its atypical dual mechanism, acting as both a weak μ-opioid receptor agonist and a serotonin-norepinephrine reuptake inhibitor (SNRI), with roughly one-tenth the potency of morphine. It is listed among the WHO's Essential Medicines.":
-    "",
+    "トラマドールはフェニルプロピルアミン系の合成オピオイド鎮痛薬であり、構造的にはコデインやモルヒネと関連している。1962年にドイツの製薬会社グリュネントール社によって開発され、1977年に市販が開始されて以来、中等度から中等度以上の痛みの治療薬として広く処方されている。トラマドールは、弱いμオピオイド受容体作動薬とセロトニン・ノルアドレナリン再取り込み阻害薬（SNRI）の両方として作用するという非定型的な二重のメカニズムによって特徴づけられ、その効力はモルヒネのおよそ10分の1である。世界保健機関（WHO）の必須医薬品リストに収載されている。",
     # Vitamin B12 / シアノコバラミン（piru-curated）
     "Vitamin B12 is the cobalt-containing vitamin needed for DNA synthesis, red blood cell formation and myelin. The body holds a store of about 2–3 mg and loses 0.1–0.2% of it a day, so a deficiency takes years to develop; the liver is the main storage organ. Absorption saturates: about 56% of a 1 µg dose is absorbed, but only about 1.3% of a 1,000 µg dose. In older people with mild deficiency, 647–1,032 µg a day by mouth was associated with 80–90% of the estimated maximum fall in methylmalonic acid, a dose more than 200 times the dietary allowance, and in deficiency 2,000 µg a day by mouth did as well as injections. No adverse effects of high intakes have been found in healthy people, and no upper limit has been set because the data are not sufficient. Nitrous oxide inactivates cobalamin; in heavy recreational users the resulting deficiency is often hidden by a normal serum B12, and spinal cord degeneration has occurred in users who were taking oral B12.":
     "",
@@ -174,7 +174,7 @@ JA_OVERVIEW: dict[str, str] = {
     "",
     # Risperidone / リスペリドン（psychonautwiki）
     "Risperidone (also known as Risperdal) is an atypical antipsychotic medication of the benzisoxazole chemical class. Risperidone is prescribed for bipolar disorder, autism, and psychotic disorders, such as in schizophrenia. It is sometimes used as a sedative to reduce the effects of psychedelics like LSD and to induce sleepiness. Benzodiazepines are also used for this purpose.":
-    "",
+    "リスペリドン（リスペルダルとしても知られる）は、ベンゾイソキサゾール系の非定型抗精神病薬です。リスペリドンは、双極性障害、自閉症、および統合失調症などの精神病性障害に対して処方されます。LSDなどの幻覚剤の効果を弱めたり、眠気を誘発したりするための鎮静剤として使用されることもあります。ベンゾジアゼピン系薬剤もこの目的で使用されます。",
     # Clonidine / クロニジン（psychonautwiki）
     "Clonidine (known by the trade names Catapres, Kapvay, Nexiclon, Clophelin, and others) is a depressant substance of the arylaminoimidazoline class. It is primarily used to treat high blood pressure, but can also be used for a variety of conditions that include attention deficit hyperactivity disorder, anxiety disorders, tic disorders, substance withdrawal, migraine, diarrhea, and certain pain conditions. \nDeveloped by Boehringer Ingelheim for its blood pressure effects, clonidine first saw clinical use in 1966. \nAs the first anti-hypertensive agent with a clearly identifiable central site of action, clonidine has been an important pharmacological tool in discovering the role of central α-adrenoceptors in the physiology of central blood pressure regulation.\nClonidine is classified as a centrally acting α2 adrenergic agonist and imidazoline receptor agonist.\nIts activity on the α2 receptors in the brainstem inhibits the release of norepinephrine (NE), resulting in decreased sympathetic nervous system tone.\nClonidine has several off-label uses. It has been prescribed to treat psychiatric disorders including stress, sleep disorders, and hyperarousal caused by post-traumatic stress disorder, borderline personality disorder, and other anxiety disorders.":
     "",
