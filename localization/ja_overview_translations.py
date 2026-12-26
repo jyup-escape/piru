@@ -7,25 +7,25 @@ JA_OVERVIEW: dict[str, str] = {
     "MDMAは、置換アンフェタミン系の代表的なエンタクトゲンであり、1912年に製薬会社メルクによって初めて開発された。1970年代に至るまでほとんど無名であったが、その後アンダーグラウンドの心理療法界で認知されるようになり、やがてナイトライフやレイブカルチャーへと広がっていった。現在では世界中で最も人気のある娯楽用薬物の1つであり、強い共感、情緒的な親密さ、および高揚感をもたらすことで知られている。「エクスタシー」として販売される錠剤には、頻繁に混ぜ物や、あるいは全く別の物質が含まれている。",
     # Methamphetamine / メタンフェタミン（dosewiki）
     "Methamphetamine is a potent synthetic stimulant of the substituted amphetamine class. First synthesized in 1893 by Japanese chemist Nagayoshi Nagai, it saw widespread use during World War II to combat fatigue and was later prescribed for obesity and attention deficit disorder under the brand name Desoxyn. Because it is more lipid-soluble than amphetamine, it enters the brain faster. Methamphetamine carries a significant risk of addiction and remains widely used as a street drug.":
-    "",
+    "メタンフェタミンは、置換アンフェタミン系に分類される強力な合成中枢神経刺激薬です。1893年に日本の化学者・長井長義によって初めて合成され、第二次世界大戦中には疲労を軽減する目的で広く使用されました。その後、デソキシン（Desoxyn）の商品名で、肥満症や注意欠如障害の治療薬として処方されていました。アンフェタミンよりも脂溶性が高いため、脳内へより速く移行します。依存症を引き起こすリスクが非常に高く、現在も違法薬物として広く乱用されています。",
     # Ketamine / ケタミン（dosewiki）
     "Ketamine is a dissociative anesthetic of the arylcyclohexylamine class, developed in the early 1960s by Parke-Davis Laboratories as a replacement for phencyclidine (PCP). Widely employed in both human and veterinary medicine, it is considered the archetypal dissociative substance. Recreational use became widespread through the 1990s rave and nightclub scenes. More recently, it has attracted significant clinical interest for its ability to rapidly alleviate treatment-resistant depression and suicidal ideation.":
-    "",
+    "ケタミンは、アリールシクロヘキシルアミン系に分類される解離性麻酔薬で、フェンシクリジン（PCP）の代替薬として、1960年代初頭にパーク・デービス社の研究所で開発されました。人間と動物の両方の医療現場で広く使用されており、代表的な解離性物質として知られています。1990年代にはレイブやナイトクラブのシーンを通じて娯楽目的での使用が広まりました。近年では、治療抵抗性うつ病や自殺念慮を速やかに軽減する可能性があることから、臨床研究において大きな注目を集めています。",
     # Gabapentin / ガバペンチン（dosewiki）
     "Gabapentin is a depressant substance of the gabapentinoid class and a structural analogue of the neurotransmitter GABA. Originally developed in the 1970s to treat epilepsy, it was first approved in the United States in 1993 and is now widely prescribed for neuropathic pain, postherpetic neuralgia, and partial-onset seizures. Its anxiolytic, sedative, and mildly euphoriant properties have led to recreational use, though tolerance is known to develop rapidly.":
-    "",
+    "ガバペンチンは、ガバペンチノイド系に分類される中枢神経抑制作用を持つ薬剤で、神経伝達物質GABA（γ-アミノ酪酸）の構造類似体です。1970年代にてんかんの治療薬として開発され、1993年に米国で初めて承認されました。現在では、神経障害性疼痛、帯状疱疹後神経痛、部分発作の治療などに広く処方されています。抗不安作用や鎮静作用に加え、軽度の多幸感をもたらすことがあり、娯楽目的で使用されるケースもありますが、耐性が比較的早く形成されることが知られています。",
     # Cocaine / コカイン（dosewiki）
     "Cocaine is a tropane alkaloid stimulant derived from the leaves of coca plants native to South America. It has a long history of medical use as a topical anesthetic owing to its intrinsic vasoconstrictor properties and voltage-gated sodium channel inhibition, though its high abuse potential has largely supplanted this role. Cocaine functions as a serotonin–norepinephrine–dopamine reuptake inhibitor, producing euphoria and heightened alertness. It is notably cardiotoxic and carries a significant potential for compulsive redosing and addiction.":
     "コカインは、南米原産のコカの木の葉から抽出されるトロパンアルカロイド系の興奮剤です。本来持っている血管収縮作用と電位依存性ナトリウムチャネル阻害作用により、局所麻酔薬として長い医療用の歴史を持っていますが、乱用リスクの高さから、現在その役割は大部分が取って代わられています。コカインはセロトニン・ノルアドレナリン・ドパミンの再取り込み阻害薬として働き、強い高揚感と覚醒状態をもたらします。特筆すべきことに心毒性があり、強迫的な再投与や依存を引き起こす高いリスクを伴います。",
     # Bupropion / ブプロピオン（freeodwiki）
     "Bupropion is a cathinone used clinically to treat major depressive disorder and to aid smoking cessation. It is also often used off-label for seasonal affective disorder and attention deficit hyperactivity disorder (ADHD), and it is sometimes used recreationally for its deliriant-like and stimulating effects. It is a norepinephrine-dopamine reuptake inhibitor (NDRI) and a nicotinic acetylcholine receptor antagonist. Its deliriant-like effects may arise from its antagonism of nicotinic acetylcholine receptors.":
-    "",
+    "ブプロピオンは、カチノン系に分類される薬剤で、臨床的には大うつ病性障害の治療や禁煙補助に使用されます。また、季節性感情障害や注意欠如・多動症（ADHD）の治療にも適応外で処方されることがあります。せん妄様作用や中枢神経刺激作用を目的として娯楽的に使用されるケースもあります。ノルアドレナリン・ドーパミン再取り込み阻害薬（NDRI）として作用すると同時に、ニコチン性アセチルコリン受容体を遮断します。せん妄に似た作用は、このニコチン性アセチルコリン受容体への拮抗作用によって生じる可能性があると考えられています。",
     # Methylphenidate / メチルフェニデート（dosewiki）
     "Methylphenidate is a central nervous system stimulant of the phenidate class. First synthesized in 1944, it became one of the most widely prescribed medications for attention deficit hyperactivity disorder (ADHD) and narcolepsy, marketed under brands such as Ritalin and Concerta. Outside clinical settings, it is used recreationally and as a cognitive enhancer, though its stimulant and euphoric effects are generally considered less pronounced than those of amphetamines.":
-    "",
+    "メチルフェニデートは、フェニデート系に分類される中枢神経刺激薬です。1944年に初めて合成され、現在では注意欠如・多動症（ADHD）やナルコレプシーの治療薬として広く処方されており、リタリン（Ritalin）やコンサータ（Concerta）などの商品名で販売されています。医療目的以外では、娯楽目的や認知機能の向上を目的として使用されることもありますが、覚醒作用や多幸感は一般にアンフェタミン系薬剤よりも弱いとされています。",
     # Fentanyl / フェンタニル（dosewiki）
     "Fentanyl is a synthetic opioid of the anilidopiperidine class first synthesized by Paul Janssen in 1960 and approved for medical use in the United States in 1968. It is approximately 50 to 100 times more potent than morphine and is used clinically for breakthrough cancer pain and intraoperative analgesia. Fentanyl is widely encountered as an adulterant in illicit drug supplies, particularly heroin, though also as an adulterant in other substances like cocaine and methamphetamine, where its extreme potency has contributed to numerous accidental overdoses and fatalities.":
-    "",
+    "フェンタニルはアニリドピペリジン系に分類される合成オピオイドで、1960年にポール・ヤンセンによって初めて合成され、1968年に米国で医療用途が承認されました。モルヒネの約50〜100倍の鎮痛作用を持ち、臨床では突出痛を伴うがん疼痛の治療や手術中の鎮痛に使用されます。違法薬物市場では、特にヘロインに混入されるほか、コカインやメタンフェタミンなどにも混入されていることがあり、その極めて強い作用によって、意図しない過量摂取や死亡事故が数多く発生しています。",
     # Alprazolam / アルプラゾラム（dosewiki）
     "Alprazolam is a fast-acting depressant of the triazolobenzodiazepine class. Developed by Jackson Hester Jr. at the Upjohn Company, it was patented in 1971 and approved for medical use in the United States in 1981. It is widely prescribed for the management of anxiety and panic disorders and remains one of the most commonly prescribed medications in the U.S. Regular or excessive use can lead to physical dependence and addiction.":
     "",
@@ -512,7 +512,7 @@ JA_OVERVIEW: dict[str, str] = {
     "",
     # Brotizolam / ブロチゾラム（dosewiki）
     "Brotizolam is a sedative-hypnotic of the thienotriazolodiazepine class, a benzodiazepine analog patented in 1974 and introduced into medical use in 1984. It is prescribed for short-term treatment of severe insomnia in parts of Europe, Israel, and Japan. Brotizolam is notable for its exceptional potency and rapid elimination, producing effects comparable to triazolam and midazolam. As with other benzodiazepines, it carries risks of respiratory depression when combined with other depressants, as well as amnesia and habit formation.":
-    "",
+    "ブロチゾラムは、チエノトリアゾロジアゼピン系に分類される鎮静催眠薬で、1974年に特許が取得され、1984年に医療用途として導入されたベンゾジアゼピン類似薬です。日本、イスラエル、ヨーロッパの一部地域では、重度の不眠症に対する短期治療薬として処方されています。高い薬理活性と速やかな消失が特徴で、トリアゾラムやミダゾラムに類似した作用を示します。他のベンゾジアゼピン系薬剤と同様に、アルコールや他の中枢神経抑制薬との併用による呼吸抑制、健忘、依存形成などのリスクがあります。",
     # ALD-52（dosewiki）
     "ALD-52 is a psychedelic lysergamide structurally related to LSD, first synthesized by Albert Hofmann at Sandoz in 1957. It functions as a prodrug that readily converts to LSD in the body, producing virtually indistinguishable effects at comparable potency. The compound gained notoriety through false claims that it was distributed as 'Orange Sunshine' during the 1960s counterculture era. Like LSD, it is not considered addictive or toxic, though unpredictable adverse psychological reactions remain possible.":
     "",
@@ -701,7 +701,7 @@ JA_OVERVIEW: dict[str, str] = {
     "",
     # Prazepam / プラゼパム（piru-curated）
     "Prazepam is a long-acting 1,4-benzodiazepine anxiolytic that functions almost entirely as a prodrug for desmethyldiazepam (nordiazepam). Compared with oral diazepam or clorazepate, desmethyldiazepam appears slowly in plasma after prazepam ingestion, reaching peak concentrations around 6 hours and producing a more gradual onset of subjective sedation. Its prolonged elimination reflects the long half-life of desmethyldiazepam (averaging roughly 70 hours), leading to steady accumulation during repeated daily dosing.":
-    "",
+    "プラゼパムは、長時間作用型の1,4-ベンゾジアゼピン系抗不安薬で、主に活性代謝物であるデスメチルジアゼパム（ノルジアゼパム）へ代謝されるプロドラッグとして作用します。経口投与後、デスメチルジアゼパムはジアゼパムやクロラゼプ酸と比較して緩やかに血中に現れ、投与から約6時間後に最高血中濃度に達するため、鎮静作用も比較的緩やかに発現します。作用が長時間持続するのは、デスメチルジアゼパムの消失半減期が長く、平均約70時間に及ぶためです。そのため、連日服用を続けると体内に薬物が蓄積していきます。",
     # Eutylone（nervewing）
     "In this personal bioassay of 90 mg oral eutylone crystals (with a smoked cannabis joint at T1:15, additional cannabis later, and 1 mg flualprazolam at T6:00 to sleep), the author experienced a warm, fluent, uninhibited social peak from T0:45 to T1:45 characterized by genuine self-acceptance rather than MDMA's overtly sentimental euphoria, with zero visual effects or nausea. From T1:45 onward, mental novelty tapered gently into taciturn stimulant burnout while classic cathinone peripheral stimulation persisted—shortness of breath, chest tightness, bruxism, constant finger fidgeting, excessive swallowing causing a sore throat, appetite loss, and inability to sleep at T6:00. Because eutylone is inexpensive and forms attractive large crystals, the author flags it as a frequent street-MDMA adulterant or substitute.":
     "",
@@ -716,7 +716,7 @@ JA_OVERVIEW: dict[str, str] = {
     "",
     # 1V-LSD（dosewiki）
     "1V-LSD is a synthetic psychedelic of the lysergamide class and a structural analogue of LSD, featuring a valeryl group bound to the indole nitrogen. It first appeared in mid-2021 as a research chemical following the German scheduling of 1cP-LSD. 1V-LSD is theorized to act as a prodrug for LSD, and user reports describe its subjective effects as near-identical to those of LSD and 1P-LSD.":
-    "",
+    "1V-LSDは、リゼルガミド系に分類される合成幻覚剤で、LSDの構造類似体です。インドール窒素にバレロイル基が結合していることが特徴で、2021年半ばにドイツで1cP-LSDが規制対象となった後、研究用化学物質として初めて市場に登場しました。体内でLSDに変換されるプロドラッグとして作用すると考えられており、動物実験でもLSDへの変換を示唆する結果が報告されています。使用者からは、LSDや1P-LSDと非常によく似た主観的作用が報告されていますが、ヒトにおける代謝や薬理作用については、さらなる研究が必要です。",
     # Canket（nervewing）
     "In this GC/MS-confirmed purified 2-FXE trial (170 mg intranasal; author explicitly warns this is a heavy personal dose reflecting a preference for high-dose exploration, with cannabis vaped at T0:20), effects struck within 3 minutes and delivered bright euphoria, painless insufflation, polychrome hexagonal visuals, and a spinning off-center gravity-well hole. Unusually lucid and ego-affirming rather than ego-dissolving, the peak shifted into a 'cold plastic psychedelic' burn of insatiable curiosity and fluent information-gathering across a 5-hour timeline (3–5 hours dose-dependently). Originally published in 2022 as 'FXE / 3-F-2'-Oxo-PCE' after avoiding an earlier 8% α-D2PV-contaminated batch, the post was later updated with an editorial note clarifying commercial 'FXE' is actually 2-FXE (CanKet).":
     "",
@@ -878,7 +878,7 @@ JA_OVERVIEW: dict[str, str] = {
     "",
     # Flubrotizolam / フルブロチゾラム（nervewing）
     "High-tier thienodiazepine (originally pressed into 'Fanax' bars) delivering consistent euphoria, creative immersion (attenuated with repeated use), and reliable sleep sedation. Shines best at mid-level doses, as higher doses become overly sedating, floppy, clumsy, and uncoordinated.":
-    "",
+    "高品質なチエノジアゼピン系薬剤（当初は『Fanax』という名称の錠剤としてプレス加工されていた）。安定した多幸感や創造的な没入感をもたらし、睡眠時には安定した鎮静作用を発揮する。創造的な没入感は反復使用によって弱まる傾向がある。中程度の用量で最も効果を発揮する一方、高用量では鎮静作用が過度に強まり、脱力感や不器用さ、運動協調性の低下が生じる。",
     # Pentylone（freeodwiki）
     "MDNMP (also known as βk-MBDP and 3,4-methylenedioxypentanone) is a novel stimulant-entactogen of the cathinone class. MDNMP is structurally related to MDPV and belongs to a group of compounds known as substituted cathinones. Little is known about its pharmacology, though it likely produces its effects by increasing the activity of serotonin, dopamine, and norepinephrine in the brain.\n\nMDNMP was developed by Boehringer Ingelheim in the 1960s but was never marketed. Around 2010 it began appearing as a recreational research chemical, and has occasionally been found as an adulterant or substitute for MDMA.\n\nUser reports indicate that MDNMP produces a mixture of classical stimulant and entactogenic effects similar to those of MDMA, methylone, and cocaine. Commonly reported effects include stimulation, disinhibition, increased libido, compulsive redosing, and euphoria. Knowledge of MDNMP remains very limited.\n\nMDNMP is sold online as a research chemical, often alongside other synthetic cathinones such as ethylone and dibutylone.":
     "",
