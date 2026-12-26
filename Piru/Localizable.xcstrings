@@ -10201,7 +10201,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@が弱める経路"
+            "value" : "%@が抑える代謝酵素"
           }
         },
         "ko" : {
@@ -10330,7 +10330,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@が強める経路"
+            "value" : "%@が働きを強める代謝酵素"
           }
         },
         "ko" : {
@@ -247990,7 +247990,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "これらの血中濃度が上がる"
+            "value" : "以下の物質の血中濃度が上がる"
           }
         },
         "ko" : {
