@@ -220,7 +220,7 @@ JA_OVERVIEW: dict[str, str] = {
     "",
     # Flunitrazepam / フルニトラゼパム（dosewiki）
     "Flunitrazepam is a potent depressant of the nitro-benzodiazepine class, first synthesized in 1972 by Hoffmann-La Roche. Approximately ten times more potent by weight than diazepam, it produces pronounced hypnotic, sedative, anxiolytic, and amnesic effects. It is prescribed in some countries for short-term insomnia treatment and as a preoperative sedative. Flunitrazepam is particularly associated with anterograde amnesia and carries significant habit-forming potential.":
-    "",
+    "フルニトラゼパムはニトロベンゾジアゼピン系の強力な中枢神経抑制薬であり、1972年にホフマン・ラ・ロシュ社によって初めて合成されました。重量あたりでジアゼパムの約10倍の効力を持ち、顕著な催眠、鎮静、抗不安、および健忘作用を引き起こします。一部の国では、不眠症の短期治療や手術前の鎮静薬として処方されています。フルニトラゼパムは特に前向性健忘との関連性が深く、強い習慣性（依存性）のリスクを伴います。",
     # 5-MeO-DMT / 5-メトキシ-N,N-ジメチルトリプタミン（dosewiki）
     "5-MeO-DMT is a naturally occurring psychedelic of the tryptamine class, found in numerous plant species and in the venom of the Colorado River toad (Incilius alvarius). It has been used in South American shamanic snuff preparations for centuries and was first identified in the plant Dictyoloma incanescens. Reputed to produce among the most powerful and intense psychedelic states within its class, it is considerably more potent by weight than its close relative DMT — a confusion between the two can lead to dangerous overdoses.":
     "",
@@ -352,7 +352,7 @@ JA_OVERVIEW: dict[str, str] = {
     "",
     # Bromazepam / ブロマゼパム（dosewiki）
     "Bromazepam is a benzodiazepine patented in 1961 by Roche and approved for medical use in 1974. It is primarily prescribed as an anxiolytic for treating anxiety and panic disorders, and is occasionally used as a premedicant prior to minor surgery. Compared to other classical benzodiazepines, bromazepam is noted for being less sedating at typical doses while producing greater muscle relaxation. Some experts suggest it carries elevated abuse potential due to its rapid onset of action.":
-    "",
+    "ブロマゼパムは、1961年にロシュ社によって特許が取得され、1974年に医療用途として承認されたベンゾジアゼピン系薬剤です。主に抗不安薬として、不安障害やパニック障害の治療に処方されるほか、小規模な外科手術の前投薬として使用されることもあります。従来のベンゾジアゼピン系薬剤と比較すると、一般的な用量では鎮静作用が比較的弱い一方、筋弛緩作用が強いとされています。また、作用の発現が速いことから、乱用されるリスクが比較的高いと指摘する専門家もいます。",
     # 25I-NBOMe（dosewiki）
     "25I-NBOMe is a synthetic substituted phenethylamine psychedelic made from 2C-I by adding an N-benzyl group. Ralf Heim synthesized it at the Free University of Berlin in 2003, and it began appearing in recreational markets around 2010. It is notably potent, with active doses below one milligram. 25I-NBOMe has a low safety ratio compared to classical psychedelics and has frequently been sold misrepresented as LSD.":
     "",
@@ -385,7 +385,7 @@ JA_OVERVIEW: dict[str, str] = {
     "",
     # DMAA / メチルヘキサナミン（freeodwiki）
     "Disclaimer: The dosage information on this website has been compiled from user reports and various sources for educational purposes only, and does not constitute a recommendation; accuracy should be cross-verified against other sources before use.\n\nMethylhexanamine (also known as 1,3-dimethylamylamine, 1,3-DMAA, and 2-amino-4-methylhexane) is a lesser-known novel stimulant of the amine class. It is structurally similar to amphetamine and is most commonly known for its inclusion in dietary supplements related to resistance training. It is generally believed to act by elevating levels of the neurotransmitters epinephrine, norepinephrine, and, to a lesser extent, dopamine in the brain.":
-    "",
+    "免責事項：本ウェブサイトに掲載されている用量情報は、教育目的でユーザーからの報告やさまざまな情報源をもとにまとめたものであり、使用を推奨するものではありません。実際に使用する前に、他の情報源と照合して正確性を確認してください。メチルヘキサンアミン（1,3-ジメチルアミルアミン、1,3-DMAA、2-アミノ-4-メチルヘキサンとも呼ばれる）は、アミン系に分類される、あまり知られていない新規の興奮剤です。アンフェタミンと構造が類似しており、主に筋力トレーニング向けの栄養補助食品に配合される成分として知られています。脳内の神経伝達物質であるエピネフリン（アドレナリン）、ノルエピネフリン（ノルアドレナリン）、およびそれより少ない程度のドーパミンの濃度を上昇させることで作用すると一般的に考えられています。",
     # 4-AcO-DMT（dosewiki）
     "4-AcO-DMT is a synthetic psychedelic of the tryptamine class, first synthesized by Albert Hofmann and Franz Troxler in 1963 during a chemical investigation into psilocin analogs. It is the acetylated form of psilocin and is widely believed to act as a prodrug for it, much like psilocybin. Its effects are frequently described as nearly indistinguishable from those of psilocybin mushrooms, though sometimes characterized as warmer or more euphoric. It has a limited history of human use.":
     "",
