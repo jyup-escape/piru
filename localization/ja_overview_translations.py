@@ -1,14 +1,3 @@
-"""薬の「概要」の日本語訳。
-
-英文の下にある "" の中に日本語を書き、`python translate_catalog.py` を実行すると
-アプリに反映されます。"" のままの項目は英語で表示されます。
-
-- 英文（左側）は変えないでください。アプリは英文の全文で訳を探します。
-- 訳の中の改行は \\n、" は \\" と書きます。
-- 表記のルールは JA_STYLE.md にあります。
-- 並びは、よく見られる薬が先です。新しい英文は `python localization/ja_fill.py` で追加します。
-"""
-
 # English overview -> Japanese. An empty string is awaiting its translation.
 # The formatter is off: each translation keeps its own line below the English.
 # fmt: off
